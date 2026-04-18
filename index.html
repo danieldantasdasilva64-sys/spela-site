@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spela Estética Avançada</title>
+
+<meta name="description" content="Spela Estética Avançada - tratamentos faciais, corporais e capilares em Campina Grande. Agende sua avaliação.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+a, a:visited, a:active, a:focus{
+    text-decoration:none !important;
+    color:inherit !important;
+    outline:none;
+}
+
+html{scroll-behavior:smooth;}
+section{scroll-margin-top:100px;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f9f7f4;
+    color:#1a1a1a;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#fff;
+    box-shadow:0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo{height:90px;}
+
+.brand{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#d4af7f;
+}
+
+.menu{display:flex;gap:15px;}
+
+.menu a{
+    padding:8px 15px;
+    border-radius:20px;
+    border:2px solid rgba(212,175,127,0.35);
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:#d4af7f;
+    color:#fff;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background: linear-gradient(135deg, rgba(255,193,112,0.7), rgba(184,150,98,0.6)), url('img/fundo.jpg');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+}
+
+.hero h1{font-size:52px;}
+.hero p{margin-top:10px;}
+
+/* BOTÃO */
+.btn{
+    margin-top:25px;
+    padding:14px 38px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#d4af7f,#b89662);
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* SEÇÕES */
+.section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.section h2{
+    color:#d4af7f;
+    margin-bottom:40px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    border:2px solid rgba(212,175,127,0.35);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* IMAGENS TRATAMENTOS */
+.imagens-trat{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.imagens-trat img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.imagens-trat img:hover{
+    transform:scale(1.05);
+}
+
+/* LOCALIZAÇÃO */
+.localizacao{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.img-local{width:30px;}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:70px;
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    animation: pulse 1.5s infinite;
+}
+
+.whatsapp img{
+    width:35px;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,0.6);}
+    70%{transform:scale(1.08);box-shadow:0 0 0 15px rgba(37,211,102,0);}
+    100%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    padding:25px;
+}
+
+/* RESPONSIVO */
+@media (max-width:768px){
+    .cards{grid-template-columns:1fr;}
+    .imagens-trat{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div style="display:flex;align-items:center;gap:10px;">
+        <img src="img/logo.png" class="logo">
+        <span class="brand">SPELA</span>
+    </div>
+
+    <nav class="menu">
+        <a href="#hero">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="dra.html">Dra.</a>
+        <a href="#localizacao">Localização</a>
+    </nav>
+</header>
+
+<section class="hero" id="hero">
+    <h1>ESTÉTICA AVANÇADA</h1>
+    <p>Realce sua beleza com elegância e naturalidade</p>
+
+    <!-- BOTÃO COM MENSAGEM AUTOMÁTICA -->
+    <button class="btn" onclick="window.location.href='https://wa.me/5583987558148?text=Olá%2C%20vim%20pelo%20site%20Spela%20e%20quero%20agendar%20uma%20avaliação'">
+        Agendar Avaliação
+    </button>
+</section>
+
+<section class="section" id="servicos">
+    <h2>Serviços</h2>
+    <div class="cards">
+        <a href="botox.html" class="card" target="_blank">Botox</a>
+        <a href="pos.html" class="card" target="_blank">Pós-operatório</a>
+        <a href="rejuvenescimento.html" class="card" target="_blank">Rejuvenescimento</a>
+    </div>
+</section>
+
+<section class="section" id="tratamentos">
+    <h2>Tratamentos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3 style="color:#d4af7f;">Faciais</h3>
+            <p>Tratamento de manchas, limpeza de pele, botox e colágeno.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color:#d4af7f;">Corporais</h3>
+            <p>Epilação, gordura localizada, estrias e pós-operatório.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color:#d4af7f;">Capilares</h3>
+            <p>Tratamento para queda de cabelo e barba.</p>
+        </div>
+
+    </div>
+
+    <div class="imagens-trat">
+        <img src="img/corpo.jpg" alt="Tratamento corporal">
+        <img src="img/rosto.jpg" alt="Tratamento facial">
+    </div>
+
+</section>
+
+<section class="section" id="localizacao">
+    <h2>Localização</h2>
+
+    <div class="localizacao">
+        <img src="img/location.png" class="img-local">
+        <p>Empresarial Moura Ramadan - Campina Grande</p>
+    </div>
+
+    <iframe 
+        src="https://www.google.com/maps?q=Empresarial+Moura+Ramadan+Campina+Grande&output=embed"
+        width="90%" height="300"
+        style="border:0;border-radius:15px;">
+    </iframe>
+</section>
+
+<footer>
+    <p>© 2026 Spela Estética Avançada</p>
+</footer>
+
+<!-- WHATSAPP COM MENSAGEM AUTOMÁTICA -->
+<a class="whatsapp" href="https://wa.me/5583987558148?text=Olá%2C%20vim%20pelo%20site%20Spela%20e%20quero%20agendar%20uma%20avaliação" target="_blank">
+    <img src="img/wpp.png" alt="WhatsApp">
+</a>
+
+</body>
+</html>

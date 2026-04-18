@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Daniela Dantas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#f9f7f4,#f1ece6);
+    color:#1a1a1a;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#fff;
+    box-shadow:0 2px 15px rgba(0,0,0,0.05);
+}
+
+.brand{
+    font-size:26px;
+    font-weight:700;
+    color:#d4af7f;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1100px;
+    margin:60px auto;
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:40px;
+    background:rgba(255,255,255,0.8);
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.08);
+}
+
+/* FOTO */
+.profile img{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    border-radius:50%;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* TEXTO */
+.info h1{
+    color:#d4af7f;
+    margin-bottom:15px;
+}
+
+.info p{
+    line-height:1.8;
+    color:#555;
+    margin-bottom:10px;
+}
+
+/* BOTÃO */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 32px;
+    border-radius:40px;
+    background:linear-gradient(135deg,#d4af7f,#b89662);
+    color:#fff;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    animation:pulse 1.5s infinite;
+}
+
+.whatsapp img{width:35px;}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.6);}
+    70%{box-shadow:0 0 0 15px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <span class="brand">SPELA</span>
+    <a href="index.html" class="btn">Voltar</a>
+</header>
+
+<div class="container">
+
+    <div class="profile">
+        <img src="img/daniela.jpg" alt="Dra. Daniela Dantas">
+    </div>
+
+    <div class="info">
+        <h1>Dra. Daniela Dantas</h1>
+
+        <p>
+        A Dra. Daniela Dantas é formada em Fisioterapia Dermatofuncional, com pós-graduação em pós-operatório de cirurgia plástica, destacando-se pela excelência no cuidado e acompanhamento dos pacientes.
+        </p>
+
+        <p>
+        Atua na área de estética avançada com foco em resultados naturais, segurança e atendimento personalizado, utilizando técnicas modernas e tecnologias de ponta.
+        </p>
+
+        <p>
+        Especialista em estética avançada com expertise em injetáveis, oferece procedimentos que valorizam a beleza natural, promovendo resultados harmoniosos e sofisticados.
+        </p>
+
+        <a href="https://wa.me/5583987558148" class="btn">Agendar Atendimento</a>
+    </div>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/5583987558148">
+    <img src="img/wpp.png">
+</a>
+
+</body>
+</html>
